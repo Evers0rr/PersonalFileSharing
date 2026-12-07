@@ -24,6 +24,9 @@ temporary/
 .env.*
 !.env.example
 
+# Local project specification
+/PROJECT_SPEC.md
+
 # Logs
 *.log
 
